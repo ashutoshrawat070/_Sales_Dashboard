@@ -1,0 +1,13 @@
+Order_ID,Date,Product,Category,Quantity,Sales,Cost,Region,Customer
+1001,2025-01-05,Laptop,Electronics,2,110000,80000,North,Amit
+1002,2025-01-10,Mobile,Electronics,5,100000,70000,South,Rahul
+1003,2025-01-15,Chair,Furniture,8,28000,18000,East,Neha
+1004,2025-02-01,Table,Furniture,4,28000,19000,West,Rohan
+1005,2025-02-12,Laptop,Electronics,3,165000,120000,North,Amit
+1006,2025-02-20,Mobile,Electronics,6,120000,85000,East,Priya
+1007,2025-03-05,Sofa,Furniture,2,50000,35000,South,Ravi
+1008,2025-03-15,Chair,Furniture,10,35000,22000,West,Ankit
+1009,2025-04-01,Mobile,Electronics,7,140000,95000,North,Priya
+1010,2025-04-18,Laptop,Electronics,2,110000,80000,East,Amit
+1011,2025-05-02,Sofa,Furniture,3,75000,52000,South,Ravi
+1012,2025-05-20,Table,Furniture,6,42000,28000,West,Rohan
